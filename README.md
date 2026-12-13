@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Ethan 👋
 
-<!--
-**swiftwarkite2/swiftwarkite2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.S. student in Electrical and Computer Engineering at **Portland State University** (Computer Architecture & Design track). B.S. in Electrical Engineering with a minor in Computer Science from the University of Portland.
 
-Here are some ideas to get you started:
+I'm interested in **RTL and FPGA design and verification**, especially real-time control and timing hardware. I'm looking for a **summer 2027 internship** (available June 12 – September 26).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured projects
+- **[apb-spi-master](https://github.com/swiftwarkite2/apb-spi-master)**: SPI master with an AMBA APB interface and a class-based SystemVerilog testbench (97.56% coverage, all 12 injected bugs caught). Four-person team project.
+- **[Verilog-Calculator](https://github.com/swiftwarkite2/Verilog-Calculator)**: 8-bit CPU extended with multiply and divide, running my hand-written 51-byte calculator program on a Basys 3 FPGA.
+- **[Verilog-Clock](https://github.com/swiftwarkite2/Verilog-Clock)**: 12-hour clock on a Basys 3 with a one-minute tick derived from the 100 MHz board clock.
+- **[Assembly-TicTacToe](https://github.com/swiftwarkite2/Assembly-TicTacToe)**: touchscreen game in ARM Cortex-M7 assembly on an STM32 board.
+- **[Python-Motor](https://github.com/swiftwarkite2/Python-Motor)** and **[Python-Drone](https://github.com/swiftwarkite2/Python-Drone)**: PD feedback control design and simulation.
+
+### Skills
+SystemVerilog · Verilog · Vivado · QuestaSim · Basys 3 / Artix-7 · C · Python · MATLAB · ARM assembly
+
+### Links
+[Portfolio](https://swiftwarkite2.github.io) · [LinkedIn](https://www.linkedin.com/in/ethan-brown-492920272)
